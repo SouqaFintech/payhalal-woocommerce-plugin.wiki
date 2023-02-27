@@ -17,13 +17,13 @@ Move the `payhalal-woocommerce-plugin` to `wp-contents/plugins/` (make sure to e
 
 Enable and configure Payhalal on your Woocommerce admin.
 
-![image](https://user-images.githubusercontent.com/60608288/221506877-8c096601-5c7e-4d54-bdde-6b9d8a0bc6b8.png)
-
-![image](https://user-images.githubusercontent.com/60608288/221506766-92ee60a7-2ba0-44c2-b16d-036516bf2dfa.png)
+![image](https://user-images.githubusercontent.com/60608288/221506852-4dfbf6d4-be92-46d9-af96-3f3f9e2fb3e9.png)
 
 ![image](https://user-images.githubusercontent.com/60608288/221506827-8d43c229-191a-4bf3-a7ed-35b68a01df87.png)
 
-![image](https://user-images.githubusercontent.com/60608288/221506852-4dfbf6d4-be92-46d9-af96-3f3f9e2fb3e9.png)
+![image](https://user-images.githubusercontent.com/60608288/221506766-92ee60a7-2ba0-44c2-b16d-036516bf2dfa.png)
+
+![image](https://user-images.githubusercontent.com/60608288/221506877-8c096601-5c7e-4d54-bdde-6b9d8a0bc6b8.png)
 
 ### Method 2
 
