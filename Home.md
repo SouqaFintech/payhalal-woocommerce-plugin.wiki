@@ -27,7 +27,7 @@ Enable and configure Payhalal on your Woocommerce admin.
 
 ### Method 2
 
-Upload and configure Payhalal on your Woocommerce admin.
+Upload the `payhalal-woocommerce-plugin-main.zip` file and configure Payhalal on your Woocommerce admin.
 
 ![image](https://user-images.githubusercontent.com/60608288/221508676-9772f3d9-d2c9-46ea-8895-111664ef43b7.png)
 
