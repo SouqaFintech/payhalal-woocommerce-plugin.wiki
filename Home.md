@@ -1,5 +1,12 @@
 # Payhalal WooCommerce Plugin Wiki
 
+## Getting your Payhalal App Keys
+Head over to the [Payhalal Merchant Dashboard](https://merchant.payhalal.my/login.php) > General > Developer Tools. From there, you will be able to select the keys from the Payhalal apps that you have.
+
+<img width="818" alt="CleanShot 2023-02-28 at 11 01 43@2x" src="https://user-images.githubusercontent.com/60608288/221742605-6668da13-3141-4f5f-9c75-ceb7a12d6fb3.png">
+
+*Note:* Developer Tools are only available to Online merchants.
+
 ## Installation Instructions:
 
 ### Method 1
